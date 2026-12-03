@@ -1,0 +1,9 @@
+actv_code_type_id,actv_short_len,seq_num,actv_code_type,proj_id,wbs_id,actv_code_type_scope,export_flag
+143,20,74250,Key Milestones,,,AS_Global,
+147,3,17530,Department,,,AS_Global,
+148,5,17540,Responsibility,,,AS_Global,
+149,5,4301,Phase,,,AS_Global,
+1455,3,0,Phase,4408,,AS_Project,
+1456,10,258410,Contracts,4408,,AS_Project,
+1457,10,258410,Responsibility Proj,4408,,AS_Project,
+1458,10,258410,Submittal Activity,4408,,AS_Project,

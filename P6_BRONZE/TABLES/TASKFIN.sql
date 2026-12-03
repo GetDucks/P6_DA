@@ -1,0 +1,18 @@
+CREATE TABLE IF NOT EXISTS P6_BRONZE.TASKFIN (
+    FIN_DATES_ID        TEXT,
+    TASK_ID             TEXT,
+    PROJ_ID             TEXT,
+    ACT_WORK_QTY        TEXT,
+    ACT_WORK_COST       TEXT,
+    ACT_EQUIP_QTY       TEXT,
+    ACT_EQUIP_COST      TEXT,
+    ACT_MAT_COST        TEXT,
+    ACT_EXPENSE_COST    TEXT,
+    BCWP                TEXT,
+    PERFM_WORK_QTY      TEXT,
+    BCWS                TEXT,
+    SCHED_WORK_QTY      TEXT
+)
+ENGINE = InnoDB
+DEFAULT CHARACTER SET utf8mb4
+ROW_FORMAT = DYNAMIC;

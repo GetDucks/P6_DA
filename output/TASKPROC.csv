@@ -1,0 +1,49 @@
+proc_id,task_id,proj_id,seq_num,proc_name,complete_flag,proc_wt,complete_pct,proc_descr
+30483,98147,4408,100,Install Plumbing Risers,N,1,0,<HTML><BODY bgColor=#ffffff><P>&nbsp;</P></BODY></HTML>
+30484,98147,4408,101,Sprinkler Rough In,N,1,0,<HTML><BODY bgColor=#ffffff><P>&nbsp;</P></BODY></HTML>
+30485,98147,4408,102,Layout and Top Rack,N,1,0,<HTML><BODY bgColor=#ffffff><P>&nbsp;</P></BODY></HTML>
+30486,98147,4408,103,Electrical Rough In,N,5,0,<HTML><BODY bgColor=#ffffff><P>&nbsp;</P></BODY></HTML>
+30487,98147,4408,104,Interior Rough and Finishes,N,5,0,<HTML><BODY bgColor=#ffffff><P>&nbsp;</P></BODY></HTML>
+30488,98147,4408,105,HVAC Duct Rough In,N,1,0,<HTML><BODY bgColor=#ffffff><P>&nbsp;</P></BODY></HTML>
+30489,98147,4408,106,HVAC Rough Inspection,N,10,0,
+30490,98147,4408,107,Frame Walls & Soffits & Prehang,N,1,0,
+30491,98147,4408,108,Install Plumbing In Walls,N,5,0,<HTML><BODY bgColor=#ffffff><P>&nbsp;</P></BODY></HTML>
+30492,98147,4408,109,Electrical Wiring,N,5,0,<HTML><BODY bgColor=#ffffff><P>&nbsp;</P></BODY></HTML>
+30493,98147,4408,110,Plumbing Rough Inspection,N,1,0,
+30494,98147,4408,111,Electrical Rough Inspection,N,10,0,
+30495,98147,4408,112,Framing Inspection,N,10,0,
+30496,98147,4408,113,Install Insulation & Drywall One Side,N,5,0,<HTML><BODY bgColor=#ffffff><P>&nbsp;</P></BODY></HTML>
+30497,98147,4408,114,Install Drywall 2nd Side,N,5,0,
+30498,98147,4408,115,"Finish Drywall (Bead, Tape, Knockdown Texture)",N,5,0,
+30499,98147,4408,116,Cut Plugs & Switches,N,1,0,
+30500,98147,4408,117,Install Interior Door Frames,N,1,0,
+30501,98147,4408,118,Interior Trim & Millwork,N,1,0,
+30502,98147,4408,119,Paint,N,10,0,
+30503,98147,4408,120,Install Cabinet Carcasss,N,1,0,<HTML><BODY bgColor=#ffffff><P>&nbsp;</P></BODY></HTML>
+30504,98147,4408,121,"Tile Kitchen, Foyer & Baths",N,5,0,<HTML><BODY bgColor=#ffffff><P>&nbsp;</P></BODY></HTML>
+30505,98147,4408,122,Install Kit Plumbing Fixtures,N,5,0,<HTML><BODY bgColor=#ffffff><P>&nbsp;</P></BODY></HTML>
+30506,98147,4408,123,Install Bath Mirrors & Enclosures,N,1,0,
+30507,98147,4408,124,Install Bath Harware & Accessories,N,1,0,
+30508,98147,4408,125,Finish Kitchen & Bath Plumbing,N,5,0,
+30509,98147,4408,126,Paint 2nd Coat,N,10,0,
+30510,98147,4408,127,Finish Plumbing Inspection,N,1,0,<HTML><BODY></BODY></HTML>
+30511,98147,4408,128,Install HVAC Unit & Startup,N,1,0,
+30512,98147,4408,129,Carpet Units,N,10,0,<HTML><BODY bgColor=#ffffff><P>&nbsp;</P></BODY></HTML>
+30513,98147,4408,130,Install Interior Doors,N,1,0,
+30514,98147,4408,131,Install Security Finishes,N,1,0,
+30515,98147,4408,132,Touch Up Drywall,N,1,0,
+30516,98147,4408,133,Install Appliances,N,5,0,
+30517,98147,4408,134,Touch Up Paint,N,5,0,
+30518,98147,4408,135,Punchlist,N,10,0,<HTML><BODY></BODY></HTML>
+30699,98174,4408,140010,Masonry,N,3,0,<HTML><BODY></BODY></HTML>
+30700,98174,4408,140020,Colar Beam,N,1,0,
+30701,98174,4408,140030,Roof Trusses,N,1,0,
+30702,98174,4408,140040,Widows & Doors,N,1,0,
+30703,98174,4408,140050,Wall Finishes,N,1,0,
+30704,98174,4408,140060,Roof Membrane & Tiles,N,1,0,
+30705,98174,4408,140070,Plumbing,N,2,0,
+30706,98174,4408,140080,Electrical,N,1,0,
+30707,98174,4408,140090,HVAC,N,2,0,
+30708,98174,4408,140100,Lockup,N,1,0,
+30709,98174,4408,140110,FF&E,N,1,0,
+30710,98174,4408,140120,Tile Flooring,N,2,0,

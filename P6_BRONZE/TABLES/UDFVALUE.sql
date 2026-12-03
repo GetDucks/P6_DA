@@ -1,0 +1,12 @@
+CREATE TABLE IF NOT EXISTS P6_BRONZE.UDFVALUE (
+    UDF_TYPE_ID         TEXT,
+    FK_ID               TEXT,
+    PROJ_ID             TEXT,
+    UDF_DATE            TEXT,
+    UDF_NUMBER          TEXT,
+    UDF_TEXT            LONGTEXT,
+    UDF_CODE_ID         TEXT
+)
+ENGINE = InnoDB
+DEFAULT CHARACTER SET utf8mb4
+ROW_FORMAT = DYNAMIC;

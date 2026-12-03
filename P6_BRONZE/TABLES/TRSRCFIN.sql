@@ -1,0 +1,11 @@
+CREATE TABLE IF NOT EXISTS P6_BRONZE.TRSRCFIN (
+    FIN_DATES_ID        TEXT,
+    TASKRSRC_ID         TEXT,
+    TASK_ID             TEXT,
+    PROJ_ID             TEXT,
+    ACT_QTY             TEXT,
+    ACT_COST            TEXT
+)
+ENGINE = InnoDB
+DEFAULT CHARACTER SET utf8mb4
+ROW_FORMAT = DYNAMIC;

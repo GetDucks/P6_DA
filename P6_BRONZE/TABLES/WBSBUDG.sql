@@ -1,0 +1,11 @@
+CREATE TABLE IF NOT EXISTS P6_BRONZE.WBSBUDG (
+    WBS_BUDG_ID         TEXT,
+    PROJ_ID             TEXT,
+    WBS_ID              TEXT,
+    START_DATE          TEXT,
+    SPEND_COST          TEXT,
+    BENEFIT_COST        TEXT
+)
+ENGINE = InnoDB
+DEFAULT CHARACTER SET utf8mb4
+ROW_FORMAT = DYNAMIC;

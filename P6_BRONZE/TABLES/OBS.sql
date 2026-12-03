@@ -1,0 +1,9 @@
+CREATE TABLE IF NOT EXISTS P6_BRONZE.OBS (
+    OBS_ID              VARCHAR(255),
+    PARENT_OBS_ID       VARCHAR(255),
+    GUID                VARCHAR(255),
+    SEQ_NUM             VARCHAR(255),
+    OBS_NAME            VARCHAR(255),
+    OBS_DESCR           LONGTEXT
+)
+DEFAULT CHARACTER SET utf8mb4;

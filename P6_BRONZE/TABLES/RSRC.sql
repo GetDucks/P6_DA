@@ -1,0 +1,36 @@
+CREATE TABLE IF NOT EXISTS P6_BRONZE.RSRC (
+    RSRC_ID                     TEXT,
+    PARENT_RSRC_ID              TEXT,
+    CLNDR_ID                    TEXT,
+    ROLE_ID                     TEXT,
+    SHIFT_ID                    TEXT,
+    USER_ID                     TEXT,
+    POBS_ID                     TEXT,
+    GUID                        TEXT,
+    RSRC_SEQ_NUM                TEXT,
+    EMAIL_ADDR                  TEXT,
+    EMPLOYEE_CODE               TEXT,
+    OFFICE_PHONE                TEXT,
+    OTHER_PHONE                 TEXT,
+    RSRC_NAME                   TEXT,
+    RSRC_SHORT_NAME             TEXT,
+    RSRC_TITLE_NAME             TEXT,
+    DEF_QTY_PER_HR              TEXT,
+    COST_QTY_TYPE               TEXT,
+    OT_FACTOR                   TEXT,
+    ACTIVE_FLAG                 TEXT,
+    AUTO_COMPUTE_ACT_FLAG       TEXT,
+    DEF_COST_QTY_LINK_FLAG      TEXT,
+    OT_FLAG                     TEXT,
+    CURR_ID                     TEXT,
+    UNIT_ID                     TEXT,
+    RSRC_TYPE                   TEXT,
+    LOCATION_ID                 TEXT,
+    RSRC_NOTES                  LONGTEXT,
+    LOAD_TASKS_FLAG             TEXT,
+    LEVEL_FLAG                  TEXT,
+    LAST_CHECKSUM               TEXT
+)
+ENGINE = InnoDB
+DEFAULT CHARACTER SET utf8mb4
+ROW_FORMAT = DYNAMIC;

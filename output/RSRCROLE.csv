@@ -1,0 +1,10 @@
+rsrc_id,role_id,skill_level,role_short_name,role_name,rsrc_short_name,rsrc_name,rsrc_type,rsrc_role_id
+6585,1567,3,Trades,Trades,Elec,Electrician,RT_Labor,1567
+6587,1567,3,Trades,Trades,Floor,Floor and Carpet Layer,RT_Labor,1567
+6590,1567,3,Trades,Trades,Plumb,Plumber,RT_Labor,1567
+6591,1567,3,Trades,Trades,FCarp,Finish Carpenter,RT_Labor,1567
+6592,1567,3,Trades,Trades,RCarp,Rough Carpenter,RT_Labor,1567
+6593,1567,3,Trades,Trades,GenLabor,Laborer-Construction,RT_Labor,1567
+6604,1174,3,Manage,Management,PMs,Project Managers,RT_Labor,1174
+6650,1567,3,Trades,Trades,HVAC,HVAC,RT_Labor,1567
+6878,1567,3,Trades,Trades,Paint,Painter,RT_Labor,1567

@@ -1,0 +1,10 @@
+CREATE TABLE IF NOT EXISTS P6_BRONZE.ACTVTYPE (
+    ACTV_CODE_TYPE_ID       VARCHAR(255),
+    ACTV_SHORT_LEN          VARCHAR(255),
+    SEQ_NUM                 VARCHAR(255),
+    ACTV_CODE_TYPE          VARCHAR(255),
+    PROJ_ID                 VARCHAR(255),
+    WBS_ID                  VARCHAR(255),
+    ACTV_CODE_TYPE_SCOPE    VARCHAR(255),
+    EXPORT_FLAG             VARCHAR(255)
+);

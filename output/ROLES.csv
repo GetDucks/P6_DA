@@ -1,0 +1,4 @@
+role_id,parent_role_id,seq_num,role_name,role_short_name,pobs_id,def_cost_qty_link_flag,cost_qty_type,role_descr,last_checksum
+1174,1165,5,Management,Manage,,Y,QT_Hour,,
+1567,1165,0,Trades,Trades,,Y,QT_Hour,,
+1165,,2,E&C Roles,E&C,,Y,QT_Hour,,

@@ -1,0 +1,3 @@
+thresh_parm_id,seq_num,wbs_flag,task_flag,rsrc_flag,thresh_parm_type,thresh_parm_name,thresh_field_name,thresh_short_name
+16,2,Y,Y,N,TH_Drtn,Finish Date Variance (days),var_end_date_drtn_hr_cnt,
+17,3,Y,Y,N,TH_Drtn,Total Float (days),total_float_hr_cnt,

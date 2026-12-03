@@ -1,0 +1,8 @@
+risk_type_id,seq_num,risk_type,parent_risk_type_id
+600,1,Subcontractors & Suppliers,674
+650,0,Weather,673
+660,75401,Quality,
+664,101,Planning,670
+670,10000,Project Management,
+673,75301,Environment,
+674,75001,Contract,

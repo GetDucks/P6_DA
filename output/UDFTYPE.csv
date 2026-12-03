@@ -1,0 +1,10 @@
+udf_type_id,table_name,udf_type_name,udf_type_label,logical_data_type,super_flag,indicator_expression,summary_indicator_expression,export_flag
+129,PROJECT,user_field_129,Schedule Status,FT_STATICTYPE,N,,,
+130,PROJECT,user_field_130,Cost Status,FT_STATICTYPE,N,,,
+131,PROJECT,user_field_131,Scope Status,FT_STATICTYPE,N,,,
+132,PROJECT,user_field_132,Quality,FT_STATICTYPE,N,,,
+135,PROJECT,user_field_135,Overall Status,FT_STATICTYPE,N,,,
+161,PROJECT,user_field_161,Risk Assessment,FT_STATICTYPE,N,,,
+462,PROJECT,user_field_462,Safety,FT_STATICTYPE,N,,,
+463,PROJECT,user_field_463,Change,FT_STATICTYPE,N,,,
+563,PROJWBS,user_field_563,Cost Performance,FT_STATICTYPE,N,,,

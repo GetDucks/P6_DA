@@ -1,0 +1,14 @@
+CREATE TABLE IF NOT EXISTS P6_BRONZE.THRSPARM (
+    THRESH_PARM_ID          TEXT,
+    SEQ_NUM                 TEXT,
+    WBS_FLAG                TEXT,
+    TASK_FLAG               TEXT,
+    RSRC_FLAG               TEXT,
+    THRESH_PARM_TYPE        TEXT,
+    THRESH_PARM_NAME        TEXT,
+    THRESH_FIELD_NAME       TEXT,
+    THRESH_SHORT_NAME       TEXT
+)
+ENGINE = InnoDB
+DEFAULT CHARACTER SET utf8mb4
+ROW_FORMAT = DYNAMIC;

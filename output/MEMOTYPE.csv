@@ -1,0 +1,6 @@
+memo_type_id,seq_num,eps_flag,proj_flag,wbs_flag,task_flag,memo_type
+1,8,Y,Y,Y,Y,Sponsor Feedback
+23,2500,Y,Y,Y,Y,Anticipated Problems
+32,100,Y,Y,Y,Y,Lessons Learned
+95,24,N,Y,Y,Y,Recent Accomplishments
+680,1701,Y,Y,Y,Y,Progress Photographs

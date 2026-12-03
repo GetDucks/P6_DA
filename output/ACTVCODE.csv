@@ -1,0 +1,36 @@
+actv_code_id,parent_actv_code_id,actv_code_type_id,actv_code_name,short_name,seq_num,color,total_assignments
+1511,,143,Key Milestones,Key MS,0,,14
+1518,,147,Engineering Department,ENG,10,,40
+1521,,147,Construction Department,CON,40,,91
+1523,,148,Tom Mills,MILLS,20,,24
+1524,,148,Linda Haris,HARIS,30,,40
+1525,,148,Tim Evans,EVANS,40,,41
+1526,,148,Meg Foley,FOLEY,50,,17
+1528,,148,Joe Nolan,NOLAN,70,,9
+1530,,149,Design and Engineering Phase,DESGN,10,,16
+1531,,149,Procurement Phase,PROCR,20,,2
+1535,,149,Foundation Construction Phase,FOUND,60,,23
+1536,,149,Structural Phase,STRUC,70,,7
+1537,,149,Rough-In Phase,ROUGH,80,,9
+1538,,149,Close-In Phase,CLOSE,90,,38
+1539,,149,Finishes and Closeout Phase,FINSH,100,,36
+5864,,1455,Phase 1,1,0,000000,
+5865,5864,1455,Phase 1.1,1,0,000000,
+5866,,1455,Phase 3,3,201,000000,
+5867,,1455,Phase 2,2,200,000000,
+5868,,1456,Basic Metal Materials and Methods,AA450-01500,500,000000,
+5869,,1456,Basic Electrical Materials and Methods,AA450-00001,0,000000,
+5870,,1456,Earthwork,AA450-01000,100,000000,
+5871,,1456,Basic Concrete Materials and Methods,AA450-01100,200,000000,
+5872,,1456,Rough Carpentry,AA450-00300,300,000000,
+5873,,1456,Basic Masonry Materials and Methods,AA450-00602,400,000000,
+5874,,1456,Basic Mechanical Materials and Methods,AA450-00700,600,000000,
+5875,,1457,"Standard Paving and Concrete, Inc.",STDPAV,0,000000,
+5876,,1457,ACME General Contractors,ACMEGC,100,000000,
+5877,,1457,Stesson Industrials,STRESS,200,000000,
+5878,,1457,Tri-State Steel,STEEL,300,000000,
+5879,,1457,Electrical Contractors,ELECTR,400,000000,
+5880,,1457,Brink Contractors,BRINK,500,000000,
+5881,,1457,ACE Mason Contractors,MASON,600,000000,
+5882,,1457,Mechanical Contractors,MECH,700,000000,
+5883,,1458,Yes,Y,0,000000,

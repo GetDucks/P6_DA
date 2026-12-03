@@ -1,0 +1,19 @@
+CREATE TABLE IF NOT EXISTS P6_BRONZE.PROJTHRS (
+    THRESH_ID           TEXT,
+    PROJ_ID             TEXT,
+    OBS_ID              TEXT,
+    THRESH_PARM_ID      TEXT,
+    STATUS_CODE         TEXT,
+    PRIORITY_TYPE       TEXT,
+    THRESH_TYPE         TEXT,
+    WBS_ID              TEXT,
+    TRACK_VIEW_ID       TEXT,
+    LO_PARM_VALUE       TEXT,
+    HI_PARM_VALUE       TEXT,
+    WINDOW_START        TEXT,
+    WINDOW_END          TEXT,
+    ISSUE_CNT           TEXT
+)
+ENGINE = InnoDB
+DEFAULT CHARACTER SET utf8mb4
+ROW_FORMAT = DYNAMIC;

@@ -1,0 +1,14 @@
+CREATE TABLE IF NOT EXISTS P6_BRONZE.RSRCROLE (
+    RSRC_ID             TEXT,
+    ROLE_ID             TEXT,
+    SKILL_LEVEL         TEXT,
+    ROLE_SHORT_NAME     TEXT,
+    ROLE_NAME           TEXT,
+    RSRC_SHORT_NAME     TEXT,
+    RSRC_NAME           TEXT,
+    RSRC_TYPE           TEXT,
+    RSRC_ROLE_ID        TEXT
+)
+ENGINE = InnoDB
+DEFAULT CHARACTER SET utf8mb4
+ROW_FORMAT = DYNAMIC;

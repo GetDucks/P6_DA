@@ -1,0 +1,10 @@
+CREATE TABLE IF NOT EXISTS P6_BRONZE.TASKMEMO (
+    MEMO_ID             TEXT,
+    TASK_ID             TEXT,
+    MEMO_TYPE_ID        TEXT,
+    PROJ_ID             TEXT,
+    TASK_MEMO           LONGTEXT
+)
+ENGINE = InnoDB
+DEFAULT CHARACTER SET utf8mb4
+ROW_FORMAT = DYNAMIC;

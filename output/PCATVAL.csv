@@ -1,0 +1,17 @@
+proj_catg_id,proj_catg_type_id,seq_num,proj_catg_short_name,parent_proj_catg_id,proj_catg_name
+22,11,2,2 High,,2 High Priority
+33,13,1,Jones,,Mary Jones
+91,44,2,Allen,,Mitch Allen
+93,45,3,030,,030
+243,84,200,In Process,,In Process
+356,101,1,Major,,Major Project - >=$500k & <$2mil
+534,118,400,5 NPV over $2M,,5 NPV over $2M
+537,119,200,3 Ind Standard,,3 Industry Standard
+540,120,200,2 Hire or Outsource,,2 Hire or Outsource
+545,117,200,2 Moderate Alignment,,2 Moderate Alignment
+806,167,400,Development,,Development
+887,200,100,Rev Growth,,Revenue Growth
+1041,227,600,Australia,,Australia
+1077,236,101,1039500,,Healthcare
+1190,237,1,Construction,,Construction
+1192,54,400,CapConst,,Capital Construction

@@ -1,0 +1,3 @@
+doc_id,doc_seq_num,deliv_flag,doc_name,parent_doc_id,proj_id,doc_status_id,doc_catg_id,doc_date,version_name,guid,tmpl_guid,doc_short_name,author_name,private_loc,public_loc,doc_mgmt_type,cr_external_doc_key,doc_content
+20408,10,N,MasterSpec,,4408,,,2007-08-15 00:00,1,I0HnlTL5Qv6k5CUEuxnCgw,,,exp,,C:\`Presales\Documents\MasterSpec.pdf,DM_Local,,
+20409,20,N,Risk Impact_051305,,4408,,,2007-08-15 00:00,1,fEbxe9kbRTa00QrC7sxJPQ,,,exp,,C:\`Presales\Documents\Risk Impact_051305.gif,DM_Local,,
